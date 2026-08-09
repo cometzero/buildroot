@@ -1,0 +1,6 @@
+config BR2_PACKAGE_NPU_V01_APP
+	bool "npu-v01-app"
+	depends on BR2_aarch64
+	help
+	  Functional test application for the QEMU NPU v0.1 DRM
+	  accelerator driver.
